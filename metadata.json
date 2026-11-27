@@ -1,0 +1,6 @@
+{
+  "name": "HigherChem SQA",
+  "description": "Interactive study and test platform for SQA Higher Chemistry featuring topic quizzes, a Data Booklet periodic table, and mock exam progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
